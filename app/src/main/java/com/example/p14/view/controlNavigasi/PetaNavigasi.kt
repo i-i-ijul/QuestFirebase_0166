@@ -33,3 +33,13 @@ fun HostNavigasi(
                 navigateToItemUpdate = {
                     navController.navigate("${DestinasiDetail.route}/${it}") })
         }
+        composable(DestinasiEntry.route) {
+            EntrySiswaScreen(navigateBack = { navController.navigate(DestinasiHome.route) })
+        }
+        composable(DestinasiDetail.routeWithArgs, arguments = listOf(navArgument(DestinasiDetail.itemIdArg) {
+            type = NavType.StringType })) {
+            DetailSiswaScreen(navigateToEditItem = { navController.navigate("${DestinasiEdit.route}/$it") },
+                navigateBack = { navController.navigate(DestinasiHome.route) })
+        }
+    }
+}
