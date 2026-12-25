@@ -17,9 +17,9 @@ import com.example.p14.view.route.DestinasiHome
 import com.example.p14.view.route.HomeScreen
 
 @Composable
-fun DataSiswaApp(modifier: Modifier = Modifier) {
+fun DataSiswaApp() {
     val navController = rememberNavController()
-    HostNavigasi(navController = navController, modifier = modifier)
+    HostNavigasi(navController = navController)
 }
 
 @Composable
