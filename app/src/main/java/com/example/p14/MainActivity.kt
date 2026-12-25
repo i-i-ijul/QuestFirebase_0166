@@ -9,7 +9,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import com.example.p14.ui.theme.P14Theme
-import com.example.p14.view.controlNavigasi.AplikasiDataSiswa
+import com.example.p14.view.controlNavigasi.DataSiswaApp
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -17,8 +17,10 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             P14Theme{
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    AplikasiDataSiswa(
+                Scaffold(
+                    modifier = Modifier.fillMaxSize()
+                ) { innerPadding ->
+                    DataSiswaApp(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
