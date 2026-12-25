@@ -21,3 +21,9 @@ fun DataSiswaApp(modifier: Modifier = Modifier) {
     val navController = rememberNavController()
     HostNavigasi(navController = navController, modifier = modifier)
 }
+
+@Composable
+fun HostNavigasi(
+    navController: NavHostController,
+    modifier: Modifier = Modifier
+)
